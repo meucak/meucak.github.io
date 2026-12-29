@@ -4,6 +4,7 @@ Minimal, statik kişisel bağlantı sayfası ve NFC dijital kartvizit (`meucak.v
 
 - **Site:** https://meucak.github.io/
 - **vCard:** https://meucak.github.io/meucak.vcf
+- **Instagram:** https://www.instagram.com/meuucak/
 - **LinkedIn:** https://www.linkedin.com/in/meucak
 - **GitHub:** https://github.com/meucak
 
