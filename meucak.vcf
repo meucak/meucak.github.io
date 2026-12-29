@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Uçak;Mehmet Emre;;;
+FN:Mehmet Emre Uçak
+NICKNAME:meucak
+URL;TYPE=LinkedIn:https://www.linkedin.com/in/meucak
+URL;TYPE=GitHub:https://github.com/meucak
+NOTE:LinkedIn: https://www.linkedin.com/in/meucak | GitHub: https://github.com/meucak
+END:VCARD
